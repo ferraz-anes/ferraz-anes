@@ -25,22 +25,10 @@
 ## 👨‍💻 About me
 
 - 🎯 I build **data & AI solutions** and the **web platforms** around them, from raw data to a deployed app.
-- 🇩🇿 Working in **Algeria**, where applied AI for businesses is still a young field, and I want to help change that.
+- 🇩🇿  Working in **Algeria**, where applied AI for businesses is still a young field, and I want to help change that.
 - 🧪 I like **end-to-end projects**: data cleaning → modelling → API → frontend → presentation.
 - 🛡️ I care about **safe-by-design systems**: role-based access, audit logs, read-only AI-generated queries, human validation.
 - 🗣️ Languages: **Arabic · French · English**
-
-<details>
-<summary><b>🎲 Fun facts (click to expand)</b></summary>
-
-<br>
-
-- I'd rather be **guided step by step** and understand each piece than copy a full solution.
-- I run **local LLMs** (built from source, no shortcuts) on a modest VM to help with debugging and data work.
-- I prototype in the terminal first, UI second.
-- I believe a good README is half the project 😉
-
-</details>
 
 ---
 
