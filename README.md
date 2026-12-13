@@ -90,7 +90,7 @@
 A platform for **private schools and tutoring schools in Algeria**, with separate spaces for platform admins, schools, parents, students, teachers and staff.
 
 - 🌍 Trilingual interface (**Arabic / French / English**), switchable per user
-- 🇩🇿 Data model built around the **Algerian school system** (cycles, branches, trimesters) and local geography (wilayas, dairas, communes)
+- 🇩🇿  Data model built around the **Algerian school system** (cycles, branches, trimesters) and local geography (wilayas, dairas, communes)
 - 🔑 Parents sign up by email; students log in with a **school-issued code** (no email/password needed for kids)
 - 🔗 Secure parent ↔ student linking via school-controlled codes, with parent approval for tutoring enrolment
 
