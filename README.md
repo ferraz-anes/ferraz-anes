@@ -116,21 +116,6 @@ A **private, non-public web app** to manage a large community with a strict hier
 </details>
 
 <details>
-<summary><b>🏥 Messy clinic appointments — data-quality pipeline</b></summary>
-
-<br>
-
-A cleaning pipeline for a deliberately messy 1,000-row appointments dataset.
-
-- 📊 Notebook + script that generates an **HTML data-quality report** *before* any cleaning
-- 🔒 Raw data stays untouched; every step works on a **copy**, with one script per fix
-- ✅ Each fix is verified (row counts and value distributions checked after every step)
-
-**Stack:** `Python` `pandas` `Jupyter`
-
-</details>
-
-<details>
 <summary><b>🧠 NL → SQL multi-model agent</b> &nbsp;<img src="https://img.shields.io/badge/status-design-blue" /></summary>
 
 <br>
