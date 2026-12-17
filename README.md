@@ -116,21 +116,6 @@ A **private, non-public web app** to manage a large community with a strict hier
 </details>
 
 <details>
-<summary><b>📉 Telco customer churn prediction</b> &nbsp;<img src="https://img.shields.io/badge/status-in%20progress-yellow" /></summary>
-
-<br>
-
-End-to-end ML project: predict which telecom subscribers are likely to churn so operators can act early.
-
-- 📥 Data gathering → 🔍 EDA → 🧹 preprocessing → 🤖 logistic regression → 💾 trained model
-- 🖥️ Demo app hosting the model
-- 🎞️ Project presentation built as an **interactive web page** (not slides)
-
-**Stack:** `Python` `pandas` `scikit-learn` `Jupyter`
-
-</details>
-
-<details>
 <summary><b>🏥 Messy clinic appointments — data-quality pipeline</b></summary>
 
 <br>
