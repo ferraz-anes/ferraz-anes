@@ -156,13 +156,11 @@ A Python automation script that parses firewall address-object CLI output and ap
 
 | Topic | Focus | Progress |
 |-------|-------|----------|
-| 📊 **Power BI** | Hard, professional-level business questions on retail data | ![](https://geps.dev/progress/90) |
+| 📊 **Power BI** | Professional-level business questions on retail data | ![](https://geps.dev/progress/90) |
 | 🐧 **Debian (CLI only)** | Administration practice in a VMware VM, SSH from host | ![](https://geps.dev/progress/100) |
-| 🤖 **Local LLMs** | Running small models with llama.cpp for coding & data help | ![](https://geps.dev/progress/100) |
-| 🐍 **Python for data science** | OOP, regex, file handling, venvs | ![](https://geps.dev/progress/85) |
+| 🤖 **Local LLMs** | Running models with llama.cpp for coding & data help | ![](https://geps.dev/progress/100) |
+| 🐍 **Python for data science** | OOP, regex, file handling, venvs, ML/DL | ![](https://geps.dev/progress/85) |
 | ⚛️ **Next.js + TypeScript** | App Router, auth flows, i18n | ![](https://geps.dev/progress/90) |
-
-<sub>Progress bars are just for fun; edit the numbers in the URLs to match reality.</sub>
 
 ---
 
